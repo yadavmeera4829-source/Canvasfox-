@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CanvasFox</title>
+
+<style>
+body{
+margin:0;
+background:#0B0B0F;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+.hero{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+}
+
+.cf{
+font-size:90px;
+color:#1e90ff;
+animation:spin 8s linear infinite;
+}
+
+@keyframes spin{
+0%{transform:rotateY(0deg);}
+100%{transform:rotateY(360deg);}
+}
+
+h2{
+font-weight:300;
+letter-spacing:2px;
+}
+
+.btn{
+margin-top:30px;
+padding:12px 28px;
+border:1px solid #1e90ff;
+color:#1e90ff;
+background:none;
+cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+<div class="cf">CF</div>
+<h2>Wear Your Identity</h2>
+
+<button class="btn" onclick="window.open('https://instagram.com/canvasfox.in')">
+Shop on Instagram
+</button>
+
+</div>
+
+</body>
+</html>
